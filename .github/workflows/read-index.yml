@@ -1,0 +1,16 @@
+name: Read index.html
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  show-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Read index.html file
+        run: cat index.html
